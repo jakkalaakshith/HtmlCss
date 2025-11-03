@@ -1,0 +1,132 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-5">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>
+            forms project
+        </title>
+
+    </head>
+    <body>
+        <form action="main.java" >
+            <table border="5">
+                <thead>
+                    <tr >
+                        <th colspan="2">Registration from</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <label for="name">Enter Name </label>
+                        </td>
+                        <td>
+                            <input type="text" name="FUllname " id="name" pattern="[A-z]{3,}" required imnlength="3" maxlength="20" placeholder="enter full name">
+
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="pass"> Enter Password</label>
+                        </td>
+                        <td>
+                            <input type="password" name="password" id="pass" pattern="[A-Za-z0-9@]{10,}" placeholde="enter strong password" required maxlength="15">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="add">Enter Address </label>
+                        </td>
+                        <td>
+                            <textarea name="add" cols="30" rows="3" id="add" placeholder="enter your query"></textarea>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td >
+                            <label for="game">Select Game</label>
+                        </td>
+                        <td>
+                            <input type="checkbox" name="sport" id="h" value="Hockey">
+                            <label for="h">Hockey</label> <br>
+                             <input type="checkbox" name="sport" id="F" value="FOotball">
+                            <label for="F">Football</label> <br>
+                            <input type="checkbox" name="sport" id="B" value="Batminton">
+                            <label for="B">Batminton</label><br>
+                             <input type="checkbox" name="sport" id="C" value="Circket">
+                            <label for="C">Circket</label><br>
+                             <input type="checkbox" name="sport" id="V" value="Volleyball">
+                            <label for="V">Volleyball</label>
+                        </td> 
+
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="Gender">Gender</label>
+                        </td>
+                        <td>
+                            <input type="Radio" name="Gen" value="male" id="M" checked>
+                            <label for="M">Male</label>
+                            <input type="radio" name="Gen" value="Female" id="Female">
+                            <label for="Female">Female</label>
+
+                        </td>
+                    </tr>
+                   <tr>
+                    <td>
+                        <label for="age">Select ur age</label>
+                    </td>
+                    <td>
+                        <select name="age" id="age">
+                            <option value="15">15</option>
+                            <option value="16">16</option>
+                            <option value="17">17</option>
+                            <option value="18">18</option>
+                            <option value="19">19</option>
+                            <option value="20">20</option>
+                            <option value="21">21</option>
+                            <option value="more than 21">more than 21</option>
+
+
+                        </select>
+                    </td>
+                   </tr>
+                   <tr>
+                    <td>
+                        <label for="photo">Select Photo</label>
+                    </td>
+                    <td>
+                        <input type="file" name="File" id="photo" value="image file">
+                    </td>
+                   </tr>
+                    <tr>
+                    <td><p>Select Country </p></td>
+                    <td>
+                        <input type="text" id="country" list="countries">
+                        <datalist name="country"id="countries">
+                         
+                            <option value="ind">india</option>
+                            <option value="USA">America</option>
+                            
+                        <option value="aus">austraila</option>
+                            <option value="indo">indo</option>
+                            
+                        </datalist>
+                    </td>
+                   </tr>
+                   <tr>
+                   <div>
+                    <td colspan="2">
+                    <input type="Button" name="click" value="click me" id="clk">
+                   <input type="reset" name="reset" value="reset" class="reset">
+                   <input type="submit" name="submit" value="Submit Form" class="submit">
+                    </td>
+                    </div>
+                   </tr>
+                  
+                </tbody>
+            </table>
+        </form>
+      
+    </body>
+</html>

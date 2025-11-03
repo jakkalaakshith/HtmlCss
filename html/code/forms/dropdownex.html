@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+</head>
+<body>
+    <form action="main.java">
+        <div>
+            <p>select your branch</p>
+        <select name="branch">
+            <optgroup label="ENGG">
+            <option value="cse">computer science</option>
+            <option value="IT">Information technology</option>
+            <option value="AIML">AIML</option>
+            </optgroup>
+            <optgroup label="Degree">
+            <option value="BSE">BSE</option>
+            <option value="Bcom">Bcom</option>
+            <option value="BEE">BEE</option>
+            <option value="BA">BA</option>
+            </optgroup>
+
+        </select>
+        </div><br>
+        <div>
+            <input type="text" list="countries" name="country">
+      <datalist id="countries">
+        <option value="india">India</option>
+       <option value="Indonasia">Indonasia</option>
+      <option value="Japan">Japan</option>
+        <option value="Korean">Korean</option>
+        <option value="USA">USA</option>
+      </datalist>
+
+
+        </div><br>
+        <input type="submit">
+    </form>
+    
+</body>
+</html>

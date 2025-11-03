@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <form action="main.java"     >   
+     
+     <div>
+    <label for="mail">email : </label>
+    <input type="email" placeholder="enter a mail" id="mail" name="mail">
+
+    </div><br>
+    <div>
+        <label for="pass">password : </label>
+        <input type="password" id='pass' name="pas">
+
+    </div><br>
+    <div>
+    <label for="name">Name : </label>
+    <input type="text" name="name" id="name" placeholder="enter your name" required>
+
+</div><br>
+<div>
+    <label for="phon">Phone : </label>
+    <input type="number" id="Phno" name="phone">
+</div>
+<br>
+<div>
+<label for="dob">bateofbirth : </label>
+<input type="date" name="dateofbirth" id="dob">
+</div><br>
+<div>
+    <label for="clr">color: </label>
+    <input type="color" name="color" id="clr">
+</div><br>
+<div>
+    <span>Gender : </span>
+ 
+    <input type="radio" name="gen" id="gender" value="male" checked>
+       <label for="gender"> Male</label>
+    <input type="radio" name="gen" id="gende" value="female">
+    <label for="gende">Female</label>
+    <input type="radio" name="gen" id="others" value="others">
+    <label for="others">Nottosay</label>
+</div><br>
+<div>
+    <span>fav food :</span>
+    <input type="checkbox" name="food" id="veg" value="veg">
+    <label for="veg">veg food</label>
+    <input type="checkbox" name="food" id="nonveg" value="non-veg" checked>
+    <label for="nonveg">non-veg</label>
+    <input type="checkbox" name="food" id="sweet" value="sweets">
+    <label for="sweet">sweets</label>
+</div><br>
+<div>
+<label for="url">URL: </label>
+<input type="url" name="url" id="url" value="https://youtu.be/xAsWteYn1no?si=4pMB1ZSRBo_mLNrL" readonly disabled>
+
+</div>
+<br>
+<div>
+    <label for="search">Search : </label>
+    <input type="search" name="query" id="search" placeholder="search">
+    </label>
+
+</div><br>
+<div>
+    <label for="html">HTML : </label>
+    <input type="range" id="html" value="80">
+</div><br>
+<div>
+    <label for="wk">week:   </label>
+    <input type="week" name="week" id="wk">
+
+</div><br>
+<div>
+    <label for="month">Month : </label>
+    <input type="month" id="month">
+</div>
+<div>
+    <label for="file">upload :</label>
+<input type="file" id="file">
+</div><br>
+<div>
+    <label for="dt">date-time : </label>
+    <input type="datetime-local" id="dt">
+</div><br>
+<div>
+
+    <input type="hidden" name="imp" id="hidden" value="cse">
+
+</div>
+<br>
+<div>
+    <input type="submit" value="submit">
+</div><br>
+<div>
+            <p>select your branch</p>
+        <select name="country">
+            <optgroup label="ENGG">
+            <option value="cse">computer science</option>
+            <option value="IT">Information technology</option>
+            <option value="AIML">AIML</option>
+            </optgroup>
+            <optgroup label="Degree">
+            <option value="BSE">BSE</option>
+            <option value="Bcom">Bcom</option>
+            <option value="BEE">BEE</option>
+            <option value="BA">BA</option>
+            </optgroup>
+
+        </select>
+        </div><br>
+         <div>
+            <input type="text" list="countries" name="country">
+      <datalist id="countries">
+        <option value="india">India</option>
+       <option value="Indonasia">Indonasia</option>
+      <option value="Japan">Japan</option>
+        <option value="Korean">Korean</option>
+        <option value="USA">USA</option>
+      </datalist>
+
+
+        </div>
+        <br>
+        
+</form>
+
+    
+</body>
+</html>
